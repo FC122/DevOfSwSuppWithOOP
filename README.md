@@ -1,3 +1,5 @@
+
+
 # DevOfSwSuppWithOOP
 
 ## Opis
@@ -54,11 +56,11 @@ ili preuzmi .zip i raspakiraj
 
 Otvori solution pomoći Visual Studija ili Visual Studio Codea
 
-U Program.cs kad želiš pokrenuti klijentski kod (ClientCode.cs) nekog namespace-a promjeni referencirani namespace. U primjeru ispod namespace je OOPBankingSystem
+U Program.cs kad želiš pokrenuti klijentski kod (ClientCode.cs) nekog namespace-a promjeni referencirani namespace. U primjeru ispod namespace je DevOfSwSuppWithOOP.DesignPatterns.Behavioral.Solution3
 ```cs
 public static class Program{
     public static void Main(string[] args){
-        OOPBankingSystem.ClientCode.Run();
+        DevOfSwSuppWithOOP.DesignPatterns.Behavioral.Solution3.ClientCode.Run();
     }
 }
 ```
